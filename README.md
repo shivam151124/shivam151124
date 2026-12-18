@@ -1,33 +1,46 @@
 
-# SHIVAM BEHERA
+<!-- ===================================================== -->
+<!--                  SHIVAM BEHERA                        -->
+<!--             GITHUB PROFILE README                     -->
+<!-- ===================================================== -->
 
-<h3 align="center">SOFTWARE DEVELOPER · PROGRAMMING FACULTY · MCA – GENERATIVE AI</h3>
+<h1 align="center">Shivam Behera</h1>
+
+<h3 align="center">
+  Software Developer · Programming Faculty · MCA – Generative AI
+</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=FF914D&center=true&vCenter=true&width=850&lines=Code.+Create.+Teach.+Innovate.;Full+Stack+Developer+%7C+Python+%7C+Java;Programming+Faculty+%26+Technical+Mentor;Exploring+Generative+AI+%26+Data+Science;Building+Real+World+Projects" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=FF914D&center=true&vCenter=true&width=700&lines=Code.+Create.+Teach.+Innovate.;Full+Stack+Developer+%7C+Python+%7C+Java;Programming+Faculty+%26+Technical+Mentor;Exploring+Generative+AI+%26+Data+Science;Building+Real+World+Projects" />
 </p>
 
 <p align="center">
   <a href="https://github.com/shivam151124">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/shivam-behera-165589348/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/_shivam__1901/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" />
+  </a>
+  <a href="https://www.hackerrank.com/profile/shivambehera12">
+    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white" />
   </a>
   <a href="https://instagram.com/_shivam__1901">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram" />
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shivam151124&label=PROFILE+VISITORS&color=FF914D&style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=shivam151124&label=Profile%20Views&color=FF914D&style=flat-square" />
 </p>
 
 ---
 
 ## 01. ABOUT ME
 
-I'm **Shivam Behera**, a Computer Science graduate, software developer, programming faculty member, and technology enthusiast.
+I'm **Shivam Behera**, a Computer Science graduate, Software Developer, Programming Faculty member, and technology enthusiast.
 
 My journey combines software development, technical education, problem-solving, and entrepreneurship.
 
@@ -55,11 +68,11 @@ Currently pursuing **Master of Computer Applications (MCA) – Generative AI at 
 | HSC – Science (Bifocal Computer Science) | S.K. Somaiya Vinay Mandir, Vidyavihar | Computer Science I & II | Completed |
 | SSC | Holy Cross High School | Secondary School Certificate | Completed |
 
-### Academic Journey
+### Academic Background
 
 - 🎓 **MCA – Generative AI:** Currently pursuing at Alliance University, Bengaluru.
 - 💻 **B.Sc. Computer Science:** Graduated from Saket College, University of Mumbai.
-- 🔬 **HSC – Science (Bifocal Computer Science):** Completed at S.K. Somaiya Vinay Mandir, Vidyavihar.
+- 🔬 **HSC – Science (Bifocal Computer Science):** Completed at S.K. Somaiya Vinay Mandir, Vidyavihar, with Computer Science I & II as bifocal subjects.
 - 📚 **SSC:** Completed at Holy Cross High School.
 
 ---
@@ -77,7 +90,7 @@ Currently pursuing **Master of Computer Applications (MCA) – Generative AI at 
 - Mentored students in coding, debugging, and problem-solving.
 - Worked with faculty and students across multiple branches.
 - Focused on connecting theoretical concepts with real-world implementation.
-- Helped students develop technical confidence through hands-on learning.
+- Encouraged students to develop technical confidence through hands-on learning.
 
 ### StarX Innovations and IT Solutions
 
@@ -89,8 +102,8 @@ Currently pursuing **Master of Computer Applications (MCA) – Generative AI at 
 - Mentored students through practical projects and technical training.
 - Supported software development and digital initiatives.
 - Contributed to marketing, sales, and business development.
-- Worked on building an engaging and practical learning environment.
-- Part of an educational journey involving 400+ students.
+- Helped students develop practical programming and problem-solving skills.
+- Contributed to an educational journey involving 400+ students.
 
 ### Orbit Academy
 
@@ -172,17 +185,17 @@ My learning and implementation areas include:
 - Linear Regression
 - Multiple Linear Regression
 - Logistic Regression
-- K-Nearest Neighbors
-- Support Vector Machines
+- K-Nearest Neighbors (KNN)
+- Support Vector Machines (SVM)
 - K-Means Clustering
 - Hierarchical Clustering
 - DBSCAN
-- Exploratory Data Analysis
+- Exploratory Data Analysis (EDA)
 - Data Cleaning and Preprocessing
 
 ---
 
-## 07. COMPETITIVE PROGRAMMING DASHBOARD
+## 07. COMPETITIVE PROGRAMMING
 
 <p align="center">
   <b>PROBLEM SOLVING · ALGORITHMS · CONSISTENCY</b>
@@ -196,13 +209,13 @@ My learning and implementation areas include:
 
 <p align="center">
   <a href="https://leetcode.com/u/_shivam__1901/">
-    <img src="https://img.shields.io/badge/LEETCODE-_shivam__1901-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+    <img src="https://img.shields.io/badge/LeetCode-_shivam__1901-FFA116?style=flat-square&logo=leetcode&logoColor=black" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://leetcode.com/u/_shivam__1901/">
-    <img src="https://leetcard.jacoblin.cool/_shivam__1901?theme=dark&font=Baloo&ext=contest" width="100%" />
+    <img src="https://leetcard.jacoblin.cool/_shivam__1901?theme=dark&font=Baloo&ext=contest" width="90%" />
   </a>
 </p>
 
@@ -216,23 +229,11 @@ My learning and implementation areas include:
 - Graph Algorithms
 - Greedy Algorithms
 
-<p align="center">
-  <a href="https://leetcode.com/u/_shivam__1901/">
-    <img src="https://img.shields.io/badge/VIEW_LEETCODE_PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-  </a>
-</p>
-
 ### 🟢 HackerRank
 
 <p align="center">
   <a href="https://www.hackerrank.com/profile/shivambehera12">
-    <img src="https://img.shields.io/badge/HACKERRANK-shivambehera12-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.hackerrank.com/profile/shivambehera12">
-    <img src="https://img.shields.io/badge/PROGRAMMING-CHALLENGES-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
+    <img src="https://img.shields.io/badge/HackerRank-shivambehera12-2EC866?style=flat-square&logo=hackerrank&logoColor=white" />
   </a>
 </p>
 
@@ -244,12 +245,6 @@ My learning and implementation areas include:
 - SQL
 - Algorithms
 - Programming Challenges
-
-<p align="center">
-  <a href="https://www.hackerrank.com/profile/shivambehera12">
-    <img src="https://img.shields.io/badge/VIEW_HACKERRANK_PROFILE-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
-  </a>
-</p>
 
 <p align="center">
   <i>Every problem solved is another step towards becoming a better developer.</i>
@@ -273,7 +268,7 @@ This section is automatically updated through GitHub Actions.
 
 <p align="center">
   <a href="https://github.com/shivam151124?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/Explore_Repositories-181717?style=flat-square&logo=github&logoColor=white" />
   </a>
 </p>
 
@@ -284,8 +279,8 @@ This section is automatically updated through GitHub Actions.
 ### Overall Statistics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=shivam151124&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivam151124&layout=compact&theme=tokyonight&hide_border=true" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=shivam151124&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivam151124&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ### Contribution Streak
@@ -314,21 +309,23 @@ My long-term vision is to combine technology, education, and innovation to creat
 
 ## 11. LET'S CONNECT
 
+I'm always interested in connecting with developers, educators, technology enthusiasts, and people who enjoy building meaningful things.
+
 <p align="center">
   <a href="https://github.com/shivam151124">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/shivam-behera-165589348/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://leetcode.com/u/_shivam__1901/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" />
   </a>
   <a href="https://www.hackerrank.com/profile/shivambehera12">
-    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
+    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white" />
   </a>
   <a href="https://instagram.com/_shivam__1901">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" />
   </a>
 </p>
 
