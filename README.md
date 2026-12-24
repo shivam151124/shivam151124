@@ -1,338 +1,134 @@
-
-<!-- ===================================================== -->
-<!--                  SHIVAM BEHERA                        -->
-<!--             GITHUB PROFILE README                     -->
-<!-- ===================================================== -->
-
-<h1 align="center">Shivam Behera</h1>
-
-<h3 align="center">
-  Software Developer · Programming Faculty · MCA – Generative AI
-</h3>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=FF914D&center=true&vCenter=true&width=700&lines=Code.+Create.+Teach.+Innovate.;Full+Stack+Developer+%7C+Python+%7C+Java;Programming+Faculty+%26+Technical+Mentor;Exploring+Generative+AI+%26+Data+Science;Building+Real+World+Projects" />
+  <img src="./assets/hero-animated.svg" width="100%" alt="Shivam Behera, Software Developer and Programming Faculty" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/shivam151124">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/shivam-behera-165589348/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://leetcode.com/u/_shivam__1901/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" />
-  </a>
-  <a href="https://www.hackerrank.com/profile/shivambehera12">
-    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/_shivam__1901">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" />
-  </a>
+  <a href="https://www.linkedin.com/in/shivam-behera-165589348/"><b>LINKEDIN ↗</b></a> &nbsp;·&nbsp;
+  <a href="https://leetcode.com/u/_shivam__1901/"><b>LEETCODE ↗</b></a> &nbsp;·&nbsp;
+  <a href="https://www.hackerrank.com/profile/shivambehera12"><b>HACKERRANK ↗</b></a> &nbsp;·&nbsp;
+  <a href="https://instagram.com/_shivam__1901"><b>INSTAGRAM ↗</b></a>
 </p>
 
+### The person behind the code
+
+**I'm Shivam Behera, a Computer Science graduate, software developer and programming faculty, currently pursuing MCA (Generative AI) at Alliance University, Bengaluru (2026–2028).**
+
+I turn ideas into practical applications and teach programming through hands-on learning. My journey brings together software development, technical education, problem solving and entrepreneurship.
+
+**My approach: learn continuously, build practically, teach generously.**
+
+<img src="./assets/focus.svg" width="100%" alt="Build, teach and explore" />
+
+<img src="./assets/spectrum.svg" width="100%" alt="" />
+
+## 🧠 Tech Stack
+
+<h3 align="center">Languages</h3>
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shivam151124&label=Profile%20Views&color=FF914D&style=flat-square" />
+  <img src="./assets/tech/Python-Dark.svg" width="52" height="52" alt="Python" title="Python" /> &nbsp;
+  <img src="./assets/tech/Java-Dark.svg" width="52" height="52" alt="Java" title="Java" /> &nbsp;
+  <img src="./assets/tech/CPP.svg" width="52" height="52" alt="C++" title="C++" /> &nbsp;
+  <img src="./assets/tech/C.svg" width="52" height="52" alt="C" title="C" /> &nbsp;
+  <img src="./assets/tech/CS.svg" width="52" height="52" alt="C#" title="C#" /> &nbsp;
+  <img src="./assets/tech/JavaScript.svg" width="52" height="52" alt="JavaScript" title="JavaScript" /> &nbsp;
+  <img src="./assets/tech/PHP-Dark.svg" width="52" height="52" alt="PHP" title="PHP" />
 </p>
+<p align="center"><sub>Python &nbsp;·&nbsp; Java &nbsp;·&nbsp; C++ &nbsp;·&nbsp; C &nbsp;·&nbsp; C# &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; PHP</sub></p>
 
----
-
-## 01. ABOUT ME
-
-I'm **Shivam Behera**, a Computer Science graduate, Software Developer, Programming Faculty member, and technology enthusiast.
-
-My journey combines software development, technical education, problem-solving, and entrepreneurship.
-
-I enjoy transforming ideas into practical applications, teaching programming through hands-on learning, and exploring emerging technologies.
-
-Currently pursuing **Master of Computer Applications (MCA) – Generative AI at Alliance University, Bengaluru (2026–2028).**
-
-- 💻 Building full-stack applications and software solutions.
-- 👨‍🏫 Teaching programming and mentoring aspiring developers.
-- 🤖 Exploring Generative AI, Machine Learning, and Data Science.
-- 🚀 Associated with StarX Innovations and IT Solutions.
-- 🧠 Practising Data Structures and Algorithms.
-- 🌱 Continuously learning and building.
-
-> Learn continuously. Build practically. Teach generously.
-
----
-
-## 02. EDUCATION
-
-| Qualification | Institution | Details | Period |
-| :--- | :--- | :--- | :--- |
-| MCA – Generative AI | Alliance University, Bengaluru | Master of Computer Applications | 2026–2028 |
-| B.Sc. Computer Science | Saket College, University of Mumbai | Bachelor of Science | Completed 2026 |
-| HSC – Science (Bifocal Computer Science) | S.K. Somaiya Vinay Mandir, Vidyavihar | Computer Science I & II | Completed |
-| SSC | Holy Cross High School | Secondary School Certificate | Completed |
-
-### Academic Background
-
-- 🎓 **MCA – Generative AI:** Currently pursuing at Alliance University, Bengaluru.
-- 💻 **B.Sc. Computer Science:** Graduated from Saket College, University of Mumbai.
-- 🔬 **HSC – Science (Bifocal Computer Science):** Completed at S.K. Somaiya Vinay Mandir, Vidyavihar, with Computer Science I & II as bifocal subjects.
-- 📚 **SSC:** Completed at Holy Cross High School.
-
----
-
-## 03. PROFESSIONAL EXPERIENCE
-
-### ICIT Computer Institute – Thane
-
-**Programming Faculty | Technical Educator**
-
-📅 17 April 2023 – 19 April 2025
-
-- Taught programming concepts through practical sessions.
-- Guided students in programming fundamentals and application development.
-- Mentored students in coding, debugging, and problem-solving.
-- Worked with faculty and students across multiple branches.
-- Focused on connecting theoretical concepts with real-world implementation.
-- Encouraged students to develop technical confidence through hands-on learning.
-
-### StarX Innovations and IT Solutions
-
-**Programming Trainer | Technical Mentor**
-
-📅 15 November 2024 – 16 July 2025
-
-- Contributed to programming education and student development.
-- Mentored students through practical projects and technical training.
-- Supported software development and digital initiatives.
-- Contributed to marketing, sales, and business development.
-- Helped students develop practical programming and problem-solving skills.
-- Contributed to an educational journey involving 400+ students.
-
-### Orbit Academy
-
-**IT Teacher | Programming Faculty**
-
-📅 March 2026 – Present
-
-- Teaching Information Technology and programming concepts.
-- Helping students understand technical subjects through practical examples.
-- Supporting students with coding exercises and problem-solving.
-- Encouraging logical thinking and hands-on learning.
-- Connecting academic concepts with real-world applications.
-
----
-
-## 04. TECHNICAL SKILLS
-
-### Programming Languages
-
+<h3 align="center">Frontend</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,c,cs,js,php" />
+  <img src="./assets/tech/HTML.svg" width="52" height="52" alt="HTML" title="HTML" /> &nbsp;
+  <img src="./assets/tech/CSS.svg" width="52" height="52" alt="CSS" title="CSS" /> &nbsp;
+  <img src="./assets/tech/React-Dark.svg" width="52" height="52" alt="React" title="React" /> &nbsp;
+  <img src="./assets/tech/Angular-Dark.svg" width="52" height="52" alt="Angular" title="Angular" /> &nbsp;
+  <img src="./assets/tech/Bootstrap.svg" width="52" height="52" alt="Bootstrap" title="Bootstrap" /> &nbsp;
+  <img src="./assets/tech/tailwind.svg" width="52" height="52" alt="Tailwind" title="Tailwind" />
 </p>
+<p align="center"><sub>HTML &nbsp;·&nbsp; CSS &nbsp;·&nbsp; React &nbsp;·&nbsp; Angular &nbsp;·&nbsp; Bootstrap &nbsp;·&nbsp; Tailwind</sub></p>
 
-### Frontend Development
-
+<h3 align="center">Backend</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react,angular,bootstrap,tailwind" />
+  <img src="./assets/tech/NodeJS-Dark.svg" width="52" height="52" alt="Node.js" title="Node.js" /> &nbsp;
+  <img src="./assets/tech/ExpressJS-Dark.svg" width="52" height="52" alt="Express.js" title="Express.js" /> &nbsp;
+  <img src="./assets/tech/Django.svg" width="52" height="52" alt="Django" title="Django" /> &nbsp;
+  <img src="./assets/tech/Spring-Dark.svg" width="52" height="52" alt="Spring" title="Spring" /> &nbsp;
+  <img src="./assets/tech/DotNet.svg" width="52" height="52" alt=".NET" title=".NET" />
 </p>
+<p align="center"><sub>Node.js &nbsp;·&nbsp; Express.js &nbsp;·&nbsp; Django &nbsp;·&nbsp; Spring &nbsp;·&nbsp; .NET</sub></p>
 
-### Backend Development
-
+<h3 align="center">Databases</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,django,spring,dotnet" />
+  <img src="./assets/tech/MongoDB.svg" width="52" height="52" alt="MongoDB" title="MongoDB" /> &nbsp;
+  <img src="./assets/tech/MySQL-Dark.svg" width="52" height="52" alt="MySQL" title="MySQL" /> &nbsp;
+  <img src="./assets/tech/firebase.svg" width="52" height="52" alt="Firebase" title="Firebase" />
 </p>
+<p align="center"><sub>MongoDB &nbsp;·&nbsp; MySQL &nbsp;·&nbsp; Firebase</sub></p>
 
-### Databases
-
+<h3 align="center">AI and Data</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase" />
+  <img src="./assets/tech/genai.svg" width="52" height="52" alt="Generative AI" title="Generative AI" /> &nbsp;
+  <img src="./assets/tech/ml.svg" width="52" height="52" alt="Machine Learning" title="Machine Learning" /> &nbsp;
+  <img src="./assets/tech/pandas.svg" width="52" height="52" alt="pandas" title="pandas" /> &nbsp;
+  <img src="./assets/tech/numpy.svg" width="52" height="52" alt="NumPy" title="NumPy" />
 </p>
+<p align="center"><sub>Generative AI &nbsp;·&nbsp; Machine Learning &nbsp;·&nbsp; pandas &nbsp;·&nbsp; NumPy</sub></p>
 
-### Development Tools
-
+<h3 align="center">Tools</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,androidstudio" />
+  <img src="./assets/tech/git.svg" width="52" height="52" alt="Git" title="Git" /> &nbsp;
+  <img src="./assets/tech/github.svg" width="52" height="52" alt="GitHub" title="GitHub" /> &nbsp;
+  <img src="./assets/tech/vscode.svg" width="52" height="52" alt="VS Code" title="VS Code" /> &nbsp;
+  <img src="./assets/tech/figma.svg" width="52" height="52" alt="Figma" title="Figma" /> &nbsp;
+  <img src="./assets/tech/postman.svg" width="52" height="52" alt="Postman" title="Postman" /> &nbsp;
+  <img src="./assets/tech/AndroidStudio-Dark.svg" width="52" height="52" alt="Android Studio" title="Android Studio" />
 </p>
+<p align="center"><sub>Git &nbsp;·&nbsp; GitHub &nbsp;·&nbsp; VS Code &nbsp;·&nbsp; Figma &nbsp;·&nbsp; Postman &nbsp;·&nbsp; Android Studio</sub></p>
 
-### AI & Data Science
+<img src="./assets/spectrum.svg" width="100%" alt="" />
 
-- Generative AI
-- Python for Data Science
-- NumPy and Pandas
-- Data Cleaning and Visualization
-- Machine Learning Fundamentals
-- Regression and Classification
-- Clustering Algorithms
+## 🚀 Featured Projects
 
----
-
-## 05. FEATURED PROJECTS
-
-| Project | Description | Technology |
+| Project | What it does | Built with |
 | :--- | :--- | :--- |
 | Lost-O-Meter | Real-time classroom engagement and lecture management | React, Firebase |
-| Smart Parking Management | Parking slot management and booking system | Python, Flask, SQLite |
-| Leave Manager | Employee leave management application | Web Technologies |
-| Job Portal | Job listings, applications and dashboards | MERN Stack |
-| Smart Canteen | Digital food ordering and management system | MERN Stack |
+| Smart Parking Management | Parking slot management and booking | Python, Flask, SQLite |
+| Leave Manager | Employee leave management | Web technologies |
+| Job Portal | Job listings, applications and dashboards | MERN |
+| Smart Canteen | Digital food ordering and management | MERN |
 | Food Delivery System | Food ordering application | Python |
-| Employee Management | Desktop employee management system | Python, PyQt5, MySQL |
-| Data Science Projects | Data analysis and machine learning experiments | Python, Pandas, NumPy |
+| Employee Management | Desktop employee management | Python, PyQt5, MySQL |
+| Data Science Projects | Analysis and machine learning experiments | Python, pandas, NumPy |
 
----
+## 💼 Experience
 
-## 06. DATA SCIENCE & MACHINE LEARNING
+| Role | Organisation | Period |
+| :--- | :--- | :--- |
+| IT Teacher, Programming Faculty | Orbit Academy | Mar 2026 – Present |
+| Programming Trainer, Technical Mentor | StarX Innovations and IT Solutions | Nov 2024 – Jul 2025 |
+| Programming Faculty, Technical Educator | ICIT Computer Institute, Thane | Apr 2023 – Apr 2025 |
 
-My learning and implementation areas include:
+## 🎓 Education
 
-- Linear Regression
-- Multiple Linear Regression
-- Logistic Regression
-- K-Nearest Neighbors (KNN)
-- Support Vector Machines (SVM)
-- K-Means Clustering
-- Hierarchical Clustering
-- DBSCAN
-- Exploratory Data Analysis (EDA)
-- Data Cleaning and Preprocessing
+| Qualification | Institution | Period |
+| :--- | :--- | :--- |
+| MCA, Generative AI | Alliance University, Bengaluru | 2026–2028 |
+| B.Sc. Computer Science | Saket College, University of Mumbai | Completed 2026 |
+| HSC Science (Bifocal CS) | S.K. Somaiya Vinay Mandir, Vidyavihar | Completed |
+| SSC | Holy Cross High School | Completed |
 
----
-
-## 07. COMPETITIVE PROGRAMMING
-
-<p align="center">
-  <b>PROBLEM SOLVING · ALGORITHMS · CONSISTENCY</b>
-</p>
-
-<p align="center">
-  Practising coding challenges, strengthening logical thinking, and improving problem-solving skills.
-</p>
-
-### 🟠 LeetCode
-
-<p align="center">
-  <a href="https://leetcode.com/u/_shivam__1901/">
-    <img src="https://img.shields.io/badge/LeetCode-_shivam__1901-FFA116?style=flat-square&logo=leetcode&logoColor=black" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://leetcode.com/u/_shivam__1901/">
-    <img src="https://leetcard.jacoblin.cool/_shivam__1901?theme=dark&font=Baloo&ext=contest" width="90%" />
-  </a>
-</p>
-
-**Focus Areas**
-
-- Data Structures and Algorithms
-- Arrays and Strings
-- Recursion and Backtracking
-- Dynamic Programming
-- Linked Lists and Trees
-- Graph Algorithms
-- Greedy Algorithms
-
-### 🟢 HackerRank
-
-<p align="center">
-  <a href="https://www.hackerrank.com/profile/shivambehera12">
-    <img src="https://img.shields.io/badge/HackerRank-shivambehera12-2EC866?style=flat-square&logo=hackerrank&logoColor=white" />
-  </a>
-</p>
-
-**Focus Areas**
-
-- Python Programming
-- Java Programming
-- Problem Solving
-- SQL
-- Algorithms
-- Programming Challenges
-
-<p align="center">
-  <i>Every problem solved is another step towards becoming a better developer.</i>
-</p>
-
----
-
-## 08. ALL GITHUB REPOSITORIES
-
-<p align="center">
-  <b>MY DEVELOPMENT WORK · PROJECTS · EXPERIMENTS</b>
-</p>
-
-This section is automatically updated through GitHub Actions.
+## 📂 Latest Repositories
 
 <!-- REPOSITORIES:START -->
-
-*Repository list will be generated automatically after the workflow runs.*
-
+[See all my repositories](https://github.com/shivam151124?tab=repositories)
 <!-- REPOSITORIES:END -->
 
-<p align="center">
-  <a href="https://github.com/shivam151124?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_Repositories-181717?style=flat-square&logo=github&logoColor=white" />
-  </a>
-</p>
+<img src="./assets/spectrum.svg" width="100%" alt="" />
 
----
-
-## 09. GITHUB ANALYTICS
-
-### Overall Statistics
+<p align="center"><b>Code. Create. Teach. Innovate.</b></p>
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=shivam151124&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivam151124&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-### Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=shivam151124&theme=tokyonight&hide_border=true" width="75%" />
-</p>
-
-### Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shivam151124&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-</p>
-
----
-
-## 10. BEYOND THE CODE
-
-I believe the real value of technology lies in what we create and the people we help along the way.
-
-From teaching programming to developing applications, from exploring new technologies to mentoring students, every experience has shaped my approach to learning and building.
-
-My long-term vision is to combine technology, education, and innovation to create meaningful impact.
-
----
-
-## 11. LET'S CONNECT
-
-I'm always interested in connecting with developers, educators, technology enthusiasts, and people who enjoy building meaningful things.
-
-<p align="center">
-  <a href="https://github.com/shivam151124">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/shivam-behera-165589348/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://leetcode.com/u/_shivam__1901/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" />
-  </a>
-  <a href="https://www.hackerrank.com/profile/shivambehera12">
-    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/_shivam__1901">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" />
-  </a>
-</p>
-
-<p align="center">
-  <b>CODE · CREATE · TEACH · INNOVATE</b>
-</p>
-
-<p align="center">
-  <i>Thanks for visiting my GitHub profile.</i>
+  <a href="https://www.linkedin.com/in/shivam-behera-165589348/"><b>LINKEDIN ↗</b></a> &nbsp;·&nbsp;
+  <a href="https://leetcode.com/u/_shivam__1901/"><b>LEETCODE ↗</b></a> &nbsp;·&nbsp;
+  <a href="https://www.hackerrank.com/profile/shivambehera12"><b>HACKERRANK ↗</b></a> &nbsp;·&nbsp;
+  <a href="https://instagram.com/_shivam__1901"><b>INSTAGRAM ↗</b></a>
 </p>
