@@ -119,7 +119,16 @@ I turn ideas into practical applications and teach programming through hands-on 
 ## 📂 Latest Repositories
 
 <!-- REPOSITORIES:START -->
-[See all my repositories](https://github.com/shivam151124?tab=repositories)
+- [smart-canteen-main](https://github.com/shivam151124/smart-canteen-main)
+- [FFT_PROJECT](https://github.com/shivam151124/FFT_PROJECT)
+- [FFT_SHIVAM](https://github.com/shivam151124/FFT_SHIVAM)
+- [Ad_Data_Science_New](https://github.com/shivam151124/Ad_Data_Science_New)
+- [leave_manager](https://github.com/shivam151124/leave_manager)
+- [smart_parking](https://github.com/shivam151124/smart_parking)
+- [PYTHON_CAPSTONE](https://github.com/shivam151124/PYTHON_CAPSTONE)
+- [ADST_FINAL_PROJECT](https://github.com/shivam151124/ADST_FINAL_PROJECT)
+- [job-portal-new](https://github.com/shivam151124/job-portal-new)
+- [employee-management-system-with-python-qt5](https://github.com/shivam151124/employee-management-system-with-python-qt5)
 <!-- REPOSITORIES:END -->
 
 <img src="./assets/spectrum.svg" width="100%" alt="" />
